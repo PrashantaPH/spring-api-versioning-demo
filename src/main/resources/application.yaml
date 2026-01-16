@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: spring-api-versioning-demo
+
+  mvc:
+    apiversion:
+      use:
+        path-segment: 2
+        query-parameter: version
+        header: X-API-Version
+      supported:
+        - 1
+        - 2
+      default: 1
